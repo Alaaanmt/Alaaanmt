@@ -4,8 +4,6 @@
 
 ### 💻 Full Stack Developer | Técnico en Desarrollo Web
 
-*Construyendo soluciones digitales, desde la idea hasta la implementación.*
-
 </div>
 
 ---
